@@ -9,7 +9,7 @@
     <link>https://www.ejemplo.es/</link>
     <description>Avisos de las salidas y noticias del club.</description>
     <language>es-es</language>
-    <lastBuildDate>Mon, 26 Oct 2026 09:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 01:41:00 +0000</lastBuildDate>
     <atom:link href="https://pedrosanchezmarrero-dot.github.io/cumbre-feeds/rss.xml" rel="self" type="application/rss+xml" />
 
     <!-- Cada noticia es un item -->
@@ -29,6 +29,15 @@
       <pubDate>Mon, 26 Oct 2026 08:30:00 +0000</pubDate>
       <guid>https://www.ejemplo.es/salidas/cumbre-norte.html</guid>
       <category>Nivel alto</category>
+    </item>
+
+    <item>
+      <title>Circular por los Altos de Telde</title>
+      <link>https://www.ejemplo.es/salidas/altos-telde.html</link>
+      <description>Ruta de nivel medio con vistas a la cumbre. Salida a las 8:30 desde el punto de encuentro.</description>
+      <pubDate>Thu, 10 Dec 2026 01:30:00 +0000</pubDate>
+      <guid>https://www.ejemplo.es/salidas/altos-telde.html</guid>
+      <category>Nivel medio</category>
     </item>
   </channel>
 </rss>
