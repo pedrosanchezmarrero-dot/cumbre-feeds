@@ -4,11 +4,13 @@
      ============================================================ -->
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <!-- Datos del canal: obligatorios id, title y updated -->
-  <id>https://www.ejemplo.es/atom.xml</id>
+  <id>https://pedrosanchezmarrero-dot.github.io/cumbre-feeds/atom.xml</id>
   <title>Club de Senderismo Cumbre · Próximas salidas</title>
   <subtitle>Avisos de las salidas y noticias del club.</subtitle>
   <updated>2026-10-26T09:00:00Z</updated>
-  <link rel="self" href="https://pedrosanchezmarrero-dot.github.io/cumbre-feeds/atom.xml"/>  <author>
+  <link rel="self" href="https://pedrosanchezmarrero-dot.github.io/cumbre-feeds/atom.xml"/>
+  <link rel="alternate" href="https://www.ejemplo.es/"/>
+  <author>
     <name>Club de Senderismo Cumbre</name>
   </author>
 
